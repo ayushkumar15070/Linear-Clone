@@ -1,4 +1,5 @@
 import Navbar from "./components/Navbar.jsx"
+import Home from "./pages/Home.jsx"
 
 // function Car(){
 //   return (
@@ -11,6 +12,7 @@ const App = () => {
     <div>
       <Navbar/>
       {/* <Car/> */}
+      <Home />
     </div>
   )
 }
