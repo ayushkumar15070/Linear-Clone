@@ -1,4 +1,5 @@
 import "/src/components/Navbar.css"
+import Logo from "../assets/wordmark-light.svg"
 
 function Links(props){
   return (
@@ -16,7 +17,7 @@ const Navbar = () => {
   return (
     <div className="container">
       <div className="left-section">
-        <img src="src/assets/wordmark-light.svg" alt="Logo" />
+        <img src={Logo} alt="Logo" />
       </div>
       <div className="right-section">
           <Links linkname = "Products" />
