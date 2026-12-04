@@ -1,6 +1,27 @@
 .Home-container{
+    padding: 204px 120px 20px 120px;
+    color: white;
+    /* background-color: green; */
+    margin: 0 auto;
+}
+
+.Home-container h1{
+    font-size: 3.7rem;
+}
+
+.Home-container .bottom-section{
+    margin: 20px 0 0 0 ;
     display: flex;
-    flex-direction: column;
-    align-items: bottom;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px 0 0 ;
+}
+.Home-container .bottom-section p{
+    color: gray;
+}
+
+.Home-container .bottom-section p span{
+    margin-right: 10px;
+    color: white;
 }
 
