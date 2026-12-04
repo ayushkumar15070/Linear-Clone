@@ -13,7 +13,7 @@
     width: 90px;
 }
 
-.container .right-section ul{
+.container .right-section{
     display: flex;
     align-items: center;
 }
@@ -23,7 +23,7 @@
     align-items: center;
 }
 
-.container .right-section ul li a{
+.container .right-section a{
     color: grey;
     padding: 9px 10px;
     border-radius: 34px;
@@ -31,7 +31,7 @@
     font-size: .8125rem;
 }
 
-.container .right-section ul li a:hover{
+.container .right-section a:hover{
     background-color: rgba(96, 96, 96, 0.41);
     color: white;
 }
@@ -47,7 +47,7 @@
     margin-right: 10px;
 }
 
-.container .right-section ul li a.sign-up{
+.container .right-section a.sign-up{
     background-color: rgba(255, 255, 255, 0.908);
     padding: 7px 10px;
     font-size: 14px;
@@ -56,6 +56,6 @@
     transition: all 0.3s ease;
 }
 
-.container .right-section ul li a.sign-up:hover{
+.container .right-section a.sign-up:hover{
     background-color: white;
 }
